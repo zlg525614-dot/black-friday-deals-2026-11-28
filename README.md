@@ -1,3 +1,7 @@
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/zlg525614-dot/black-friday-deals-2026-11-28/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/zlg525614-dot/black-friday-deals-2026-11-28/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+
 # DealVerdict
 
 **DealVerdict** is a fast, offline-first static Black Friday 2026 deal finder built with plain HTML, CSS, and ES modules under `app/` — no build step, no third-party runtime dependencies, no CDN requests, no external fonts or images.
