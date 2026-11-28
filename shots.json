@@ -1,0 +1,5 @@
+[
+  { "file": "1-home.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "2-deal.jpg", "path": "#/deal/tcl-65-qm8l", "viewport": { "width": 1280, "height": 800 } },
+  { "file": "3-home-phone.jpg", "path": "#/", "viewport": { "width": 390, "height": 844 } }
+]
